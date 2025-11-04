@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test_Firefox</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>3/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Oct 22 13:35:05 IST 2025</td>
+<td>Started on:</td><td>Mon Nov 03 17:09:28 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>150 seconds (150155 ms)</td>
+<tr><td>Total time:</td><td>5 seconds (5814 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,8 +67,8 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-passed'>
-<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
 <tr><td><b>Test method</b></td>
 <td><b>Attribute(s)</b></td>
 <td width="30%"><b>Exception</b></td>
@@ -76,20 +76,42 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='ContactModule.ContactModuleTest.CreateContactWithOrg()'><b>CreateContactWithOrg</b><br>Test class: ContactModule.ContactModuleTest</td>
-<td></td>
-<td>69</td>
-<td>ContactModule.ContactModuleTest@424e1977</td></tr>
-<tr>
-<td title='ContactModule.ContactModuleTest.ContactWithSupportDate()'><b>ContactWithSupportDate</b><br>Test class: ContactModule.ContactModuleTest</td>
-<td></td>
-<td>43</td>
-<td>ContactModule.ContactModuleTest@424e1977</td></tr>
-<tr>
-<td title='ContactModule.ContactModuleTest.CreateContact()'><b>CreateContact</b><br>Test class: ContactModule.ContactModuleTest</td>
-<td></td>
-<td>37</td>
-<td>ContactModule.ContactModuleTest@424e1977</td></tr>
+<td title='OrganisationModule.OrganizationModuleTest.closePrallelExecution()'><b>closePrallelExecution</b><br>Test class: OrganisationModule.OrganizationModuleTest<br/>
+<a href="#Output-2077366019" onClick='toggleBox("Output-2077366019", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2077366019" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2077366019">
+close parallel Execution<br/>
+</div>
+</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)&quot; because the return value of &quot;ListenersUtilities.UtilityObject.getTest()&quot; is null
+	at BaseClassUtilities.BaseClass.closePrallelExecution(BaseClass.java:103)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+... Removed 12 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2077366019", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2077366019'><pre>java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)&quot; because the return value of &quot;ListenersUtilities.UtilityObject.getTest()&quot; is null
+	at BaseClassUtilities.BaseClass.closePrallelExecution(BaseClass.java:103)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.afterRun(TestRunner.java:845)
+	at org.testng.TestRunner.run(TestRunner.java:618)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+</pre></div></td>
+<td>0</td>
+<td>OrganisationModule.OrganizationModuleTest@609db43b</td></tr>
 </table><p>
 </body>
 </html>

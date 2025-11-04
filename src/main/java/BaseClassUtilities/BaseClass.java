@@ -16,6 +16,7 @@ import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Parameters;
 
 import com.aventstack.extentreports.Status;
 
@@ -45,7 +46,7 @@ public class BaseClass {
 		Reporter.log("Configuration of parallel exe");
 		//UtilityObject.getTest().log(Status.INFO, "Configuration of parallel exe");
 	}
-
+	@Parameters("browser")
 	@BeforeClass
 	public void LaunchTheBrowser() throws IOException {
 		Reporter.log("Launching the browser",true);
@@ -70,10 +71,10 @@ public class BaseClass {
 		Reporter.log("Login to the application", true);
 		//UtilityObject.getTest().log(Status.INFO, "Login to the application");
 		
-		String url = p.fetchDataFromPropertyFile("url");
-		String username = p.fetchDataFromPropertyFile("username");
-		String password = p.fetchDataFromPropertyFile("password");
-		String timeouts = p.fetchDataFromPropertyFile("timeouts");
+		String url = System.getProperty("url",p.fetchDataFromPropertyFile("url"));
+		String username = System.getProperty("username",p.fetchDataFromPropertyFile("username"));
+		String password = System.getProperty("password",p.fetchDataFromPropertyFile("password"));
+		String timeouts = System.getProperty("timeouts",p.fetchDataFromPropertyFile("timeouts"));
 		wutil.waitForAnElementToLoad(driver, timeouts);
 		wutil.maximizeTheWindow(driver);
 		wutil.NavigateAppUsingTo(driver, url);

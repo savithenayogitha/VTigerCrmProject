@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test_chrome</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>3/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>6/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Oct 22 13:35:05 IST 2025</td>
+<td>Started on:</td><td>Mon Nov 03 17:09:28 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>117 seconds (117579 ms)</td>
+<tr><td>Total time:</td><td>191 seconds (191074 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,123 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='ContactModule.ContactModuleTest.logout()'><b>logout</b><br>Test class: ContactModule.ContactModuleTest<br/>
+<a href="#Output-1662461801" onClick='toggleBox("Output-1662461801", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1662461801" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1662461801">
+Logout from the application<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;link text&quot;,&quot;selector&quot;:&quot;Sign Out&quot;}
+  (Session info: chrome=142.0.7444.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [acfaeb379fa19b78fe4cffc8ca484f9e, findElement {value=Sign Out, using=link text}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\Savit\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57585}, goog:processID: 29904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57585/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: acfaeb379fa19b78fe4cffc8ca484f9e
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at BaseClassUtilities.BaseClass.logout(BaseClass.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1662461801", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1662461801'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;link text&quot;,&quot;selector&quot;:&quot;Sign Out&quot;}
+  (Session info: chrome=142.0.7444.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [acfaeb379fa19b78fe4cffc8ca484f9e, findElement {value=Sign Out, using=link text}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\Savit\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57585}, goog:processID: 29904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57585/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: acfaeb379fa19b78fe4cffc8ca484f9e
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at BaseClassUtilities.BaseClass.logout(BaseClass.java:90)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+</pre></div></td>
+<td>22</td>
+<td>ContactModule.ContactModuleTest@38e79ae3</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='ContactModule.ContactModuleTest.closeTheBrowser()'><b>closeTheBrowser</b><br>Test class: ContactModule.ContactModuleTest</td>
+<td></td>
+<td>0</td>
+<td>ContactModule.ContactModuleTest@38e79ae3</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,20 +193,83 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='OrganisationModule.OrganizationModuleTest.CreateOrgWithIndAndType()'><b>CreateOrgWithIndAndType</b><br>Test class: OrganisationModule.OrganizationModuleTest</td>
+<td title='ContactModule.ContactModuleTest.CreateContactWithOrg()'><b>CreateContactWithOrg</b><br>Test class: ContactModule.ContactModuleTest<br/>
+<a href="#Output-781829420" onClick='toggleBox("Output-781829420", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-781829420" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-781829420">
+CreateContactWithOrgTest Execution started<br/>
+CreateContactWithOrgTest Execution success<br/>
+</div>
+</td>
 <td></td>
-<td>37</td>
-<td>OrganisationModule.OrganizationModuleTest@302552ec</td></tr>
+<td>40</td>
+<td>ContactModule.ContactModuleTest@38e79ae3</td></tr>
 <tr>
-<td title='OrganisationModule.OrganizationModuleTest.CreateOrgWithPhNo()'><b>CreateOrgWithPhNo</b><br>Test class: OrganisationModule.OrganizationModuleTest</td>
+<td title='ContactModule.ContactModuleTest.ContactWithSupportDate()'><b>ContactWithSupportDate</b><br>Test class: ContactModule.ContactModuleTest<br/>
+<a href="#Output-134027220" onClick='toggleBox("Output-134027220", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-134027220" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-134027220">
+ContactWithSupportDateTest Execution started<br/>
+ContactWithSupportDateTest Execution success<br/>
+</div>
+</td>
 <td></td>
-<td>37</td>
-<td>OrganisationModule.OrganizationModuleTest@302552ec</td></tr>
+<td>23</td>
+<td>ContactModule.ContactModuleTest@38e79ae3</td></tr>
 <tr>
-<td title='OrganisationModule.OrganizationModuleTest.CreateOrganization()'><b>CreateOrganization</b><br>Test class: OrganisationModule.OrganizationModuleTest</td>
+<td title='OrganisationModule.OrganizationModuleTest.CreateOrgWithIndAndType()'><b>CreateOrgWithIndAndType</b><br>Test class: OrganisationModule.OrganizationModuleTest<br/>
+<a href="#Output-2081378181" onClick='toggleBox("Output-2081378181", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2081378181" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2081378181">
+CreateOrgWithIndAndTypeTest Execution started<br/>
+CreateOrgWithIndAndTypeTest Execution success<br/>
+</div>
+</td>
 <td></td>
-<td>42</td>
-<td>OrganisationModule.OrganizationModuleTest@302552ec</td></tr>
+<td>15</td>
+<td>OrganisationModule.OrganizationModuleTest@4e3958e7</td></tr>
+<tr>
+<td title='OrganisationModule.OrganizationModuleTest.CreateOrgWithPhNo()'><b>CreateOrgWithPhNo</b><br>Test class: OrganisationModule.OrganizationModuleTest<br/>
+<a href="#Output-1644663465" onClick='toggleBox("Output-1644663465", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1644663465" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1644663465">
+CreateOrgWithPhNoTest Execution started<br/>
+CreateOrgWithPhNoTest Execution success<br/>
+</div>
+</td>
+<td></td>
+<td>14</td>
+<td>OrganisationModule.OrganizationModuleTest@4e3958e7</td></tr>
+<tr>
+<td title='OrganisationModule.OrganizationModuleTest.CreateOrganization()'><b>CreateOrganization</b><br>Test class: OrganisationModule.OrganizationModuleTest<br/>
+<a href="#Output-1786613507" onClick='toggleBox("Output-1786613507", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1786613507" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1786613507">
+CreateOrganizationTest Execution started<br/>
+CreateOrganizationTest Execution success<br/>
+</div>
+</td>
+<td></td>
+<td>16</td>
+<td>OrganisationModule.OrganizationModuleTest@4e3958e7</td></tr>
+<tr>
+<td title='ContactModule.ContactModuleTest.CreateContact()'><b>CreateContact</b><br>Test class: ContactModule.ContactModuleTest<br/>
+<a href="#Output-287675051" onClick='toggleBox("Output-287675051", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-287675051" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-287675051">
+CreateContactTest Execution started<br/>
+CreateContactTest Execution success<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>ContactModule.ContactModuleTest@38e79ae3</td></tr>
 </table><p>
 </body>
 </html>
